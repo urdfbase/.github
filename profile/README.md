@@ -1,0 +1,19 @@
+![Fifteen robot dogs walking on one network](fifteen.gif)
+
+# Robot simulation in your browser
+
+Open a robot, repair its file, push it over, teach it to walk. Nothing to install and no GPU: the physics is MuJoCo, and it runs on your own computer at **[urdfbase.com](https://urdfbase.com)**.
+
+| | |
+|---|---|
+| **[Teach a robot to walk](https://urdfbase.com/reinforcement-learning-robotics/)** | reinforcement learning in a browser tab, for 30 robot dogs and humanoids or your own |
+| **[Walk a robot dog](https://urdfbase.com/robot-dog-simulator/)**, **[a humanoid](https://urdfbase.com/humanoid-robot-simulator/)** | steer it, shove it, open your own URDF |
+| **[Look inside a URDF](https://urdfbase.com/viewer/)**, **[repair it](https://urdfbase.com/urdf-editor/)**, **[convert it](https://urdfbase.com/convert/)** | URDF, Xacro, MJCF, SDF and USD |
+| **[Tune a drone](https://urdfbase.com/drone-pid-tuning/)** | PX4, ArduPilot and Betaflight |
+| **[Find a robot arm](https://urdfbase.com/palletizing-robot/)** | which one can stack your boxes, and [what the cell costs](https://urdfbase.com/industrial-robot-cost/) |
+
+### Here
+
+**[quadruped-locomotion-policy](https://github.com/urdfbase/quadruped-locomotion-policy)**: one walking policy for 15 robot dogs, from Unitree Go2 to Spot and ANYmal. ONNX, MuJoCo, a few lines of Python. Also on [Hugging Face](https://huggingface.co/urdfbase/quadruped-locomotion-policy).
+
+Do you build robots? [We can teach it to walk](https://urdfbase.com/robot-training-service/), or write to hello@urdfbase.com

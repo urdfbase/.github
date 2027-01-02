@@ -17,6 +17,10 @@ Open a robot, repair its file, push it over, teach it to walk. Nothing to instal
 
 **[robot-localization-benchmark](https://github.com/urdfbase/robot-localization-benchmark)**: the kidnapped robot problem for ROS 2, measured on recordings of real robots. AMCL of Nav2 and [Usher](https://urdfbase.com/usher/), 72 carries, every answer public, and room for your own localizer. Also on [Hugging Face](https://huggingface.co/spaces/urdfbase/robot-localization-benchmark), played.
 
+**[humanoid-locomotion-policy](https://github.com/urdfbase/humanoid-locomotion-policy)**: one walking policy for 27 humanoid robots, from a 3 kg OP3 to Unitree G1, Apollo and a 182 kg Atlas. Fifteen of them it had never met. Also on [Hugging Face](https://huggingface.co/urdfbase/humanoid-locomotion-policy).
+
+![Twenty-seven humanoid robots walking on one network](humanoids.gif)
+
 **[quadruped-locomotion-policy](https://github.com/urdfbase/quadruped-locomotion-policy)**: one walking policy for 15 robot dogs, from Unitree Go2 to Spot and ANYmal. ONNX, MuJoCo, a few lines of Python. Also on [Hugging Face](https://huggingface.co/urdfbase/quadruped-locomotion-policy).
 
 Do you build robots? [We can teach it to walk](https://urdfbase.com/robot-training-service/), or write to hello@urdfbase.com

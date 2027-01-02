@@ -1,4 +1,4 @@
-![Fifteen robot dogs walking on one network](fifteen.gif)
+![Seventeen robot dogs walking on one network](dogs.gif)
 
 # Robot simulation in your browser
 
@@ -21,6 +21,6 @@ Open a robot, repair its file, push it over, teach it to walk. Nothing to instal
 
 ![Twenty-seven humanoid robots walking on one network](humanoids.gif)
 
-**[quadruped-locomotion-policy](https://github.com/urdfbase/quadruped-locomotion-policy)**: one walking policy for 15 robot dogs, from Unitree Go2 to Spot and ANYmal. ONNX, MuJoCo, a few lines of Python. Also on [Hugging Face](https://huggingface.co/urdfbase/quadruped-locomotion-policy).
+**[quadruped-locomotion-policy](https://github.com/urdfbase/quadruped-locomotion-policy)**: one walking policy for 17 robot dogs, from Unitree Go2 to Spot and ANYmal. ONNX, MuJoCo, a few lines of Python. Also on [Hugging Face](https://huggingface.co/urdfbase/quadruped-locomotion-policy).
 
 Do you build robots? [We can teach it to walk](https://urdfbase.com/robot-training-service/), or write to hello@urdfbase.com
